@@ -1,0 +1,7 @@
+.tieude {
+    display: flex;
+    width: 100vw;
+    height: 40px;
+    background-color: aquamarine;
+    justify-content: space-around;
+}
